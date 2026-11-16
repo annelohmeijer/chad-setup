@@ -42,6 +42,10 @@ atuin:
     mkdir -p ~/.config/atuin
     ln -sf {{root}}/atuin/config.toml ~/.config/atuin/config.toml
 
+herdr:
+    mkdir -p ~/.config/herdr
+    ln -sf {{root}}/herdr/config.toml ~/.config/herdr/config.toml
+
 btop:
     mkdir -p ~/.config/btop
     ln -sf {{root}}/btop/btop.conf ~/.config/btop/btop.conf
@@ -52,7 +56,7 @@ claude:
     mkdir -p ~/.claude/output-styles
     for f in {{root}}/claude/output-styles/*.md; do ln -sf "$f" ~/.claude/output-styles/"$(basename "$f")"; done
 
-symlink: hooks vim nvim tmux alacritty bash lazygit atuin btop claude
+symlink: hooks vim nvim tmux herdr alacritty bash lazygit atuin btop claude
 
 # linux only
 fonts:

@@ -1,0 +1,31 @@
+# herdr config, keys mirror .tmux.conf. Full defaults: herdr --default-config
+onboarding = false
+
+[keys]
+prefix = "ctrl+s"
+
+# splits: v = side by side, b = stacked (tmux: bind v / bind b)
+split_vertical = "prefix+v"
+split_horizontal = "prefix+b"
+toggle_sidebar = "prefix+shift+b"
+
+# vim-like pane focus and resize (tmux: h/j/k/l, C-h/j/k/l)
+focus_pane_left = "prefix+h"
+focus_pane_down = "prefix+j"
+focus_pane_up = "prefix+k"
+focus_pane_right = "prefix+l"
+resize_pane_left = "prefix+ctrl+h"
+resize_pane_down = "prefix+ctrl+j"
+resize_pane_up = "prefix+ctrl+k"
+resize_pane_right = "prefix+ctrl+l"
+resize_mode = ""
+
+# tabs = tmux windows: c, n, p, 1..9, x, z are herdr defaults already
+
+# workspaces = tmux sessions (tmux: s tree, S new, K kill, d detach, r reload)
+goto = "prefix+s"
+settings = "prefix+comma"
+new_workspace = "prefix+shift+s"
+close_workspace = "prefix+shift+k"
+detach = ["prefix+d", "prefix+q"]
+reload_config = "prefix+r"
