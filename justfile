@@ -45,6 +45,7 @@ atuin:
 herdr:
     mkdir -p ~/.config/herdr
     ln -sf {{root}}/herdr/config.toml ~/.config/herdr/config.toml
+    ln -sf {{root}}/herdr/herdr-fzf-url.sh ~/.config/herdr/herdr-fzf-url.sh
 
 btop:
     mkdir -p ~/.config/btop

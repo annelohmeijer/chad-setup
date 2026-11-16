@@ -29,3 +29,16 @@ new_workspace = "prefix+shift+s"
 close_workspace = "prefix+shift+k"
 detach = ["prefix+d", "prefix+q"]
 reload_config = "prefix+r"
+
+[theme]
+name = "gruvbox"
+auto_switch = false
+
+# tmux-fzf-url (tmux: prefix+u)
+[[keys.command]]
+key = "prefix+u"
+type = "popup"
+command = "~/.config/herdr/herdr-fzf-url.sh"
+description = "open URL from pane"
+width = "80%"
+height = "50%"
