@@ -24,7 +24,10 @@ resize_mode = ""
 
 # workspaces = tmux sessions (tmux: s tree, S new, K kill, d detach, r reload)
 goto = "prefix+s"
-settings = "prefix+comma"
+settings = "prefix+period"
+rename_pane = "prefix+comma"
+previous_workspace = "prefix+shift+p"
+next_workspace = "prefix+shift+n"
 new_workspace = "prefix+shift+s"
 close_workspace = "prefix+shift+k"
 detach = ["prefix+d", "prefix+q"]
