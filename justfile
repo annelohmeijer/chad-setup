@@ -56,6 +56,14 @@ claude:
     for d in {{root}}/claude/skills/*/; do ln -sfn "$d" ~/.claude/skills/"$(basename "$d")"; done
     mkdir -p ~/.claude/output-styles
     for f in {{root}}/claude/output-styles/*.md; do ln -sf "$f" ~/.claude/output-styles/"$(basename "$f")"; done
+    just mcp
+
+# ~/.claude.json holds runtime state and gets rewritten, so register servers instead of a symlink
+mcp:
+    for name in $(jq -r 'keys[]' {{root}}/claude/mcp.json); do \
+        claude mcp remove -s user "$name" >/dev/null 2>&1 || true; \
+        claude mcp add-json -s user "$name" "$(jq -c --arg n "$name" '.[$n]' {{root}}/claude/mcp.json)"; \
+    done
 
 symlink: hooks vim nvim tmux herdr alacritty bash lazygit atuin btop claude
 

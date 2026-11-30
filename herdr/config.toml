@@ -38,6 +38,9 @@ reload_config = "prefix+r"
 name = "gruvbox"
 auto_switch = false
 
+[remote]
+manage_ssh_config = true
+
 # tmux-fzf-url (tmux: prefix+u)
 [[keys.command]]
 key = "prefix+u"

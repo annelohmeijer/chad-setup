@@ -12,7 +12,7 @@ os:
 customCommands:
   # `<c-r>` on a file: turn a review remark into a rule in the repo docs (needs the repo's `remember` skill)
   - key: "<c-r>"
-    context: "files"
+    context: "files, commitFiles, normal, staging, patchBuilding"
     description: "Claude: remember rule"
     prompts:
       - type: "input"

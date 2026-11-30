@@ -136,6 +136,9 @@ alias vf='v $(fp)'
 command -v direnv >/dev/null && eval "$(direnv hook bash)"
 command -v zoxide >/dev/null && eval "$(zoxide init bash)"
 
+# macOS sets LC_CTYPE=UTF-8, ssh forwards it, Linux rejects it (perl locale warnings)
+export LC_CTYPE=en_US.UTF-8
+
 # manually export LANG such that blesh does not complain
 # export LANG=en_US.UTF-8
 # export LANGUAGE=en

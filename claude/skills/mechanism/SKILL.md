@@ -13,7 +13,9 @@ explain *why* it broke, not that the fix landed.
 
 1. Reconstruct from the session: symptom → what was actually wrong → how we proved it.
 2. Name the layer. Be specific, not "the network":
-   `DNS | TCP | TLS | HTTP/WS | app | db | filesystem | scheduler | infra`
+   - Network: `L2 link | L3 network | L4 transport | TLS | L7 <protocol>` (e.g. `L7 DNS`, `L7 SSH`)
+   - Not network: `app | db | filesystem | process env | kernel | scheduler | platform`
+   - Tunnel: name both, e.g. `L7 SSH over L4 pipe (ProxyCommand) over L3 WireGuard`
 3. Write the note to
    `~/Documents/Second Brain/professional/3-resources/<area>/<slug>.md`
    where `<area>` is `platform-engineering` (networking, infra, containers, CI)
